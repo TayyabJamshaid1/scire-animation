@@ -1,7 +1,14 @@
+import Navbar from "@/src/components/Navbar";
+import Hero from "@/src/components/Hero";
+
 export default function Home() {
   return (
-    <main>
-      Home
-    </main>
+    <>
+      <Navbar />
+      <Hero />
+      <div style={{ height: "2000px" }}>
+        ssdsddsd
+      </div>
+    </>
   );
 }
