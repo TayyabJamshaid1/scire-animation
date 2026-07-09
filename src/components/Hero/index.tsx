@@ -1,11 +1,9 @@
 import Image from "next/image";
+import Container from "../WidthAdjustmentContainer";
 
 export default function Hero() {
   return (
-    <section
-      id="home"
-      className="relative h-screen w-full overflow-hidden"
-    >
+    <section id="home" className="relative h-screen w-full overflow-hidden">
       {/* Background */}
 
       <Image
@@ -22,13 +20,14 @@ export default function Hero() {
 
       {/* Content */}
 
-      <div className="absolute bottom-20 left-[210px] z-20">
-
+<Container className="absolute inset-0 flex  items-end pb-13">
+  <div className="flex flex-col items-start ">
+  
         <p className="text-white uppercase tracking-wide text-[18px] font-light">
           WELCOME TO
         </p>
 
-        <h1 className="mt-2 text-white text-[66px] font-bold uppercase leading-none">
+        <h1 className="mt-2 text-white text-[60px] font-bold uppercase leading-none">
           SCIRE ANIMATIONS
         </h1>
 
@@ -48,8 +47,8 @@ hover:bg-[#5b5bb5]
         >
           Get Started
         </button>
-
-      </div>
+        </div>
+      </Container>
     </section>
   );
 }
